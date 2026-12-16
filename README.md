@@ -1,5 +1,7 @@
 # Traffic Sign Classification — WiDS 5.0
 
+**Personal study** · You may run and adapt my original work privately for learning. [Licence and third-party limits](LICENSE)
+
 A 43-class convolutional neural network for the German Traffic Sign Recognition Benchmark (GTSRB), built as part of WiDS 5.0 at IIT Bombay. The repository also contains the earlier fuel-efficiency regression and handwritten-digit exercises.
 
 ## Recorded result
